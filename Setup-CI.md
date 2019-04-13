@@ -30,9 +30,10 @@ A quick note to install CI.
 
 1. Install suggested plugins, create an admin account
 1. You may need to restart jenkins to make it work (`sudo systemctl status jenkins`)
-1. Install the following plugins: Blue Ocean, Environment Injector
+1. Configure -> Configure Global Security: check "Allow anonymous read access"
+1. Install the following plugins: Blue Ocean, Embeddable Build Status, Environment Injector
 1. Install Miniconda3 for user `jenkins`, you can switch user by `sudo su - jenkins`
-1. Add environment in Jenkins -> configure system -> Environment variables, with Name `BASH_ENV` and `/var/lib/jenkins/miniconda3/etc/profile.d/conda.sh`
+1. Add environment in Jenkins -> configure system -> Environment variables, with Name `BASH_ENV` and value `/var/lib/jenkins/miniconda3/etc/profile.d/conda.sh`
 1. `pip install awscli` to setup credential by `aws configure` for user jenkins
 
 # Create a project
