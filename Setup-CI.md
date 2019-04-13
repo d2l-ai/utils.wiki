@@ -8,6 +8,7 @@ A quick note to install CI.
 1. Latex for PDF
    `sudo apt-get install texlive-full librsvg2-bin`
 1. Fonts for PDF
-
-   `wget https://raw.githubusercontent.com/d2l-ai/utils/master/install_fonts.sh`
-   `sudo bash install_fonts.sh`
+   ```
+   wget https://raw.githubusercontent.com/d2l-ai/utils/master/install_fonts.sh
+   sudo bash install_fonts.sh
+   ```
