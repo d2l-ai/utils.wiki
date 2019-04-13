@@ -34,6 +34,7 @@ A quick note to install CI.
 1. Install the following plugins: Blue Ocean, Embeddable Build Status, Environment Injector
 1. Install Miniconda3 for user `jenkins`, you can switch user by `sudo su - jenkins`
 1. Add environment in Jenkins -> configure system -> Environment variables, with Name `BASH_ENV` and value `/var/lib/jenkins/miniconda3/etc/profile.d/conda.sh`
+1. Configure -> Shell executable: /bin/bash
 1. `pip install awscli` to setup credential by `aws configure` for user jenkins
 
 # Create a project
