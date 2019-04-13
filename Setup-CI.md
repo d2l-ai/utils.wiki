@@ -12,3 +12,18 @@ A quick note to install CI.
    wget https://raw.githubusercontent.com/d2l-ai/utils/master/install_fonts.sh
    sudo bash install_fonts.sh
    ```
+
+# Install Jenkins
+
+1. Install JRE `sudo apt-get install default-jre`, check jenkins's requirement (https://jenkins.io/doc/administration/requirements/java/)
+1. Install and Start Jenkins by following https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-16-04
+1. Use forward 80 port to 8080 (jenkins in default use 8080)
+
+   ```
+   sudo iptables -A PREROUTING -t nat -i ens3 -p tcp --dport 80 -j REDIRECT --to-port 8080
+   sudo sh -c "iptables-save > /etc/iptables.rules"
+   sudo apt-get install iptables-persistent
+   ```
+
+# Configure Jenkins
+
