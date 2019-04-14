@@ -39,4 +39,4 @@ A quick note to install CI.
 
 # Create a project
 
-1. use multi-branch pipeline, add your github username/password in the credential 
+1. use multi-branch pipeline, add your github username/password in the credential. or simply create a job under the blue ocean interface.  
