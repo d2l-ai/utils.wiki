@@ -13,6 +13,7 @@ A quick note to install CI.
    wget https://raw.githubusercontent.com/d2l-ai/utils/master/install_fonts.sh
    sudo bash install_fonts.sh
    ```
+1. Install pandoc, `sudo apt-get install pandoc`
 
 # Install Jenkins
 
